@@ -1,4 +1,4 @@
-# 🏠 Welcome to Clorabase Wiki
+## 🏠 Welcome to Clorabase Wiki
 
 Welcome to the official documentation for **Clorabase** — the lightweight, serverless Backend-as-a-Service (BaaS) that transforms your GitHub repository into a powerful, zero-cost backend for Android and Java applications.
 
