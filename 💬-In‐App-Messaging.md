@@ -1,4 +1,3 @@
-# 💬 In-App Messaging
 
 The In-App Messaging module allows you to communicate with your users by displaying beautiful, targeted, and contextual messages. Messages are hosted as JSON files in your GitHub repository, meaning you can update or send new messages without releasing a new version of your app.
 
