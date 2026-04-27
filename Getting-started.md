@@ -1,5 +1,3 @@
-# 🚀 Getting Started with Clorabase
-
 Clorabase is a lightweight, serverless Backend-as-a-Service (BaaS) that turns your GitHub repository into a powerful backend for your Android applications. By leveraging GitHub's infrastructure, you can manage data, files, and updates at zero cost.
 
 ## 🛠️ Prerequisites
