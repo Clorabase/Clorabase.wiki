@@ -12,13 +12,6 @@
 - [🧱 Accessing Modules](https://github.com/Clorabase/Clorabase/wiki/Getting-started#%EF%B8%8F-accessing-modules)  
 - [🖥️ The Console App](https://github.com/Clorabase/Clorabase/wiki/Getting-started#-the-console-app)
 
-## 💬 [In-App Messaging](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%92%AC-In%E2%80%90App-Messaging)
-- [🚀 Quick Setup](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%92%AC-In%E2%80%90App-Messaging#-quick-setup)  
-- [💬 Message Styles](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%92%AC-In%E2%80%90App-Messaging#-message-styles)  
-- [🛠️ Advanced Control](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%92%AC-In%E2%80%90App-Messaging#%EF%B8%8F-advanced-control)
-- [⚙️ Backend Configuration](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%92%AC-In%E2%80%90App-Messaging#%EF%B8%8F-backend-configuration)
-- [💡 Best Practices](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%92%AC-In%E2%80%90App-Messaging#-best-practices)
-
 ## 🗄️ [Clorastore Database](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%93%82-Clorastore-Database)
 - [Initialization](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%93%82-Clorastore-Database#-initialization)  
 - [Navigating the Database](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%93%82-Clorastore-Database#%EF%B8%8F-navigating-the-database)  
@@ -32,6 +25,15 @@
 - [Uploading Files](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%93%A6-Clorabase-Storage#-uploading-files)  
 - [Retrieving Data](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%93%A6-Clorabase-Storage#-retrieving-data)  
 - [File Management](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%93%A6-Clorabase-Storage#%EF%B8%8F-file-management)
+
+
+## 💬 [In-App Messaging](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%92%AC-In%E2%80%90App-Messaging)
+- [🚀 Quick Setup](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%92%AC-In%E2%80%90App-Messaging#-quick-setup)  
+- [💬 Message Styles](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%92%AC-In%E2%80%90App-Messaging#-message-styles)  
+- [🛠️ Advanced Control](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%92%AC-In%E2%80%90App-Messaging#%EF%B8%8F-advanced-control)
+- [⚙️ Backend Configuration](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%92%AC-In%E2%80%90App-Messaging#%EF%B8%8F-backend-configuration)
+- [💡 Best Practices](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%92%AC-In%E2%80%90App-Messaging#-best-practices)
+
 
 ## 🔄 [In-App Updates](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%94%84-In%E2%80%90App-Updates)
 - [Enabling Updates](https://github.com/Clorabase/Clorabase/wiki/%F0%9F%94%84-In%E2%80%90App-Updates#-enabling-updates)  
