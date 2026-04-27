@@ -4,14 +4,14 @@ Clorastore is a document-oriented NoSQL database that organizes data into **Coll
 
 To start using the database, you first need to get a reference to the **Root Collection**.
 
-### 🤖 Android (Clorabase4A)
+#### 🤖 Android (Clorabase4A)
 
 ```java
 ClorastoreCollection db = clorabase.getDatabase();
 
 ```
 
-### ☕ Java (Clorabase4J)
+#### ☕ Java (Clorabase4J)
 
 ```java
 Collection db = clorabase.getDatabase();
@@ -23,7 +23,7 @@ Collection db = clorabase.getDatabase();
 
 You can navigate through nested collections and documents using a path-like structure.
 
-### 🤖 Android (Clorabase4A)
+#### 🤖 Android (Clorabase4A)
 
 ```java
 // Go into a sub-collection named "users"
@@ -34,7 +34,7 @@ ClorastoreDocument userDoc = users.document("rahil");
 
 ```
 
-### ☕ Java (Clorabase4J)
+#### ☕ Java (Clorabase4J)
 
 ```java
 // Go into a sub-collection
@@ -49,7 +49,7 @@ Document userDoc = users.document("rahil");
 
 Perform Create, Read, Update, and Delete operations on your documents.
 
-### 🤖 Android (Clorabase4A)
+#### 🤖 Android (Clorabase4A)
 
 _Note: 4A operations return a `Task` and execute callbacks on the UI thread_.
 
@@ -76,7 +76,7 @@ userDoc.delete();
 
 ```
 
-### ☕ Java (Clorabase4J)
+#### ☕ Java (Clorabase4J)
 
 _Note: 4J operations are synchronous and throw exceptions on failure_.
 
@@ -102,7 +102,7 @@ userDoc.delete();
 
 Filter your collection to find specific documents based on field values.
 
-### 🤖 Android (Clorabase4A)
+#### 🤖 Android (Clorabase4A)
 ```java
 // Query users where age is greater than 18
 db.collection("users").query()
@@ -120,7 +120,7 @@ db.collection("users").query()
 
 ```
 
-### ☕ Java (Clorabase4J)
+#### ☕ Java (Clorabase4J)
 
 
 ```java
